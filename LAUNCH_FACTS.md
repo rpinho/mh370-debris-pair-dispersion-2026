@@ -5,7 +5,7 @@
 
 ## Publication & Provenance
 - **Repository:** https://github.com/rpinho/mh370-debris-pair-dispersion-2026
-- **Zenodo DOI:** *(pending Zenodo minting — updated after DOI verification)*
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25162818 (Concept DOI: `10.5281/zenodo.25162817`; Record: https://zenodo.org/record/25162818)
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **AI-Assistance Disclosure:** Directed by Ricardo Pinho; analysis and independent blind CLEAN_ROOM refereeing (R1 + R2) performed by AI agents; numbers reproduced bit-for-bit from a fresh clone. Not externally peer-reviewed.
 - **Independent Blind Referee Verdict:** R2 `VERDICT: ACCEPT` (all 4 R1 CLEAN_ROOM referee items resolved, `14/14` pytest passed, fresh-clone diff identical — see `REFEREE_R1.md` and `REFEREE_R2.md`).

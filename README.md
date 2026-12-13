@@ -1,5 +1,7 @@
 # MH370 Debris Pair-Dispersion Clock & Observer-Clustering Audit (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25162818.svg)](https://doi.org/10.5281/zenodo.25162818)
+
 > **Policy Notice:** This archival open-science repository is under a **social embargo** (no X/social media promotion or external outreach). See [`LAUNCH_FACTS.md`](LAUNCH_FACTS.md).
 
 A blind, pre-registered, three-model test of whether pairwise space-time separations among Malaysia Airlines Flight 370 (MH370) Western Indian Ocean debris recoveries act as a relative-dispersion clock or independently constrain 7th-arc crash latitude, calibrated against **3,880 simultaneous NOAA Global Drifter Program (GDP) drifter pairs** (2005–2024) and validated on a **strictly disjoint 50/50 drifter-level out-of-sample split**.
@@ -127,3 +129,20 @@ python scripts/unblind_mh370.py
 ## License
 
 Released under [CC-BY-4.0](LICENSE).
+
+---
+
+## Citation
+
+```bibtex
+@software{pinho_2026_mh370_pair_dispersion,
+  author       = {Pinho, Ricardo},
+  title        = {{Blind Clean-Room Test of MH370 Debris Pair-Dispersion Clock and Observer-Clustering Bias in the South Indian Ocean}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25162818},
+  url          = {https://doi.org/10.5281/zenodo.25162818}
+}
+```
