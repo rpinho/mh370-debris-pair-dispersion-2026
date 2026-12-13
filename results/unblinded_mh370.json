@@ -1,0 +1,458 @@
+{
+  "independent_local": {
+    "subset": "independent_local",
+    "n_items": 9,
+    "n_pairs_all": 36,
+    "n_pairs_dt60": 18,
+    "n_pairs_dt30": 9,
+    "median_R_all_km": 2377.9417552791847,
+    "rms_R_all_km": 2406.2359561756425,
+    "median_R_dt60_km": 2470.014158453171,
+    "mean_observed_t_d": 740.4444444444445,
+    "close_pairs_300km_120d": [
+      {
+        "pair": "MOT-02 (Daghatane Beach, Mozambique) <-> MOT-06 (South of Chidenguele, Mozambique)",
+        "R_km": 105.8,
+        "dt_d": 119.0,
+        "t_mean_d": 718.5,
+        "either_expedition": false
+      },
+      {
+        "pair": "MOT-06 (South of Chidenguele, Mozambique) <-> MOT-07 (Anvil Bay / Chemucane, Mozambique)",
+        "R_km": 177.4,
+        "dt_d": 6.0,
+        "t_mean_d": 781.0,
+        "either_expedition": false
+      },
+      {
+        "pair": "MOT-10 (Ilot Bernache, Mauritius) <-> MOT-08 (Gris Gris Beach, Mauritius)",
+        "R_km": 57.0,
+        "dt_d": 14.0,
+        "t_mean_d": 801.0,
+        "either_expedition": false
+      }
+    ],
+    "close_pair_coincidence_250km_60d": {
+      "obs_count": 2.0,
+      "null_mean": 2.5064,
+      "null_std": 1.0513705892896208,
+      "p_value": 0.8362327534493101
+    },
+    "close_pair_coincidence_200km_30d": {
+      "obs_count": 2.0,
+      "null_mean": 0.7736,
+      "null_std": 0.7252918375729386,
+      "p_value": 0.15796840631873627
+    },
+    "travel_time_clock": {
+      "model_a_all_pairs": {
+        "mean": 553.4455719196992,
+        "median": 550.2461468670075,
+        "map": 600.0,
+        "ci90_lo": 226.43537759964778,
+        "ci90_hi": 937.8814893932198,
+        "ci90_width": 711.4461117935721,
+        "entropy_nats": 2.5389155453189067,
+        "alpha_eff": 0.125
+      },
+      "model_b_all_pairs": {
+        "mean": 700.471988262862,
+        "median": 708.3912483061987,
+        "map": 720.0,
+        "ci90_lo": 396.1140233913414,
+        "ci90_hi": 971.8403442846495,
+        "ci90_width": 575.7263208933082,
+        "entropy_nats": 4.215810343662143,
+        "alpha_eff": 0.125
+      },
+      "model_a_dt60_pairs": {
+        "mean": 535.2809213800427,
+        "median": 535.852172188815,
+        "map": 600.0,
+        "ci90_lo": 229.04109033841206,
+        "ci90_hi": 927.303842629678,
+        "ci90_width": 698.262752291266,
+        "entropy_nats": 2.4559560300758587,
+        "alpha_eff": 0.25
+      },
+      "model_b_dt60_pairs": {
+        "mean": 710.4003012184128,
+        "median": 720.2763423151998,
+        "map": 750.0,
+        "ci90_lo": 407.9447824251699,
+        "ci90_hi": 973.8708653744782,
+        "ci90_width": 565.9260829493082,
+        "entropy_nats": 4.19588632773864,
+        "alpha_eff": 0.25
+      }
+    },
+    "start_latitude_25S_40S": {
+      "model_a_joint": {
+        "mean": -39.09131773664828,
+        "median": -39.29645283096279,
+        "map": -40.0,
+        "ci90_lo": -40.0,
+        "ci90_hi": -36.86214971090543,
+        "ci90_width": 3.1378502890945725,
+        "entropy_nats": 1.2804712814112063,
+        "alpha_eff": 0.125
+      },
+      "model_a_R_only": {
+        "mean": -32.39959516310918,
+        "median": -32.21516536132155,
+        "map": -29.0,
+        "ci90_lo": -39.70763216499194,
+        "ci90_hi": -25.456326364157704,
+        "ci90_width": 14.251305800834238,
+        "entropy_nats": 2.7676927342017237,
+        "alpha_eff": 0.125
+      },
+      "model_b_richardson": {
+        "mean": -32.77082596848153,
+        "median": -32.88405592576632,
+        "map": -36.0,
+        "ci90_lo": -39.73846868093115,
+        "ci90_hi": -25.40139992024304,
+        "ci90_width": 14.337068760688108,
+        "entropy_nats": 2.770224723840758,
+        "alpha_eff": 0.125
+      },
+      "model_c_effort_coastal": {
+        "mean": -37.35082485515348,
+        "median": -37.74538684605011,
+        "map": -38.0,
+        "ci90_lo": -40.0,
+        "ci90_hi": -30.96639992750103,
+        "ci90_width": 9.03360007249897,
+        "entropy_nats": 1.7514290261310523,
+        "n_used": 9
+      },
+      "jackknife_model_a_range": [
+        -39.22,
+        -38.89
+      ],
+      "jackknife_model_c_range": [
+        -38.11,
+        -36.46
+      ]
+    }
+  },
+  "confirmed_almost_certain": {
+    "subset": "confirmed_almost_certain",
+    "n_items": 8,
+    "n_pairs_all": 28,
+    "n_pairs_dt60": 11,
+    "n_pairs_dt30": 4,
+    "median_R_all_km": 2273.547020265043,
+    "rms_R_all_km": 2420.9243622629087,
+    "median_R_dt60_km": 2476.7763639861046,
+    "mean_observed_t_d": 724.125,
+    "close_pairs_300km_120d": [
+      {
+        "pair": "MOT-02 (Daghatane Beach, Mozambique) <-> MOT-03 (Paluma Sandbank, Vilankulo, Mozambique)",
+        "R_km": 294.3,
+        "dt_d": 62.0,
+        "t_mean_d": 690.0,
+        "either_expedition": true
+      },
+      {
+        "pair": "MOT-02 (Daghatane Beach, Mozambique) <-> MOT-06 (South of Chidenguele, Mozambique)",
+        "R_km": 105.8,
+        "dt_d": 119.0,
+        "t_mean_d": 718.5,
+        "either_expedition": false
+      }
+    ],
+    "close_pair_coincidence_250km_60d": {
+      "obs_count": 0.0,
+      "null_mean": 0.7804,
+      "null_std": 0.6205262690411374,
+      "p_value": 1.0
+    },
+    "close_pair_coincidence_200km_30d": {
+      "obs_count": 0.0,
+      "null_mean": 0.1322,
+      "null_std": 0.3387419507853204,
+      "p_value": 1.0
+    },
+    "travel_time_clock": {
+      "model_a_all_pairs": {
+        "mean": 614.4645675259089,
+        "median": 616.6963702666807,
+        "map": 600.0,
+        "ci90_lo": 246.9123268879935,
+        "ci90_hi": 958.0392977786428,
+        "ci90_width": 711.1269708906493,
+        "entropy_nats": 2.6370428543966997,
+        "alpha_eff": 0.14285714285714285
+      },
+      "model_b_all_pairs": {
+        "mean": 698.4906439433332,
+        "median": 707.4673554178997,
+        "map": 730.0,
+        "ci90_lo": 388.3565946403443,
+        "ci90_hi": 972.3317971979852,
+        "ci90_width": 583.9752025576408,
+        "entropy_nats": 4.228162421177758,
+        "alpha_eff": 0.14285714285714285
+      },
+      "model_a_dt60_pairs": {
+        "mean": 685.0950722721797,
+        "median": 699.9119984423013,
+        "map": 900.0,
+        "ci90_lo": 292.010459276758,
+        "ci90_hi": 1011.685406197451,
+        "ci90_width": 719.674946920693,
+        "entropy_nats": 2.6264804392203294,
+        "alpha_eff": 0.36363636363636365
+      },
+      "model_b_dt60_pairs": {
+        "mean": 736.5010165492846,
+        "median": 752.3480243211724,
+        "map": 870.0,
+        "ci90_lo": 436.3214488224079,
+        "ci90_hi": 979.2807481866193,
+        "ci90_width": 542.9592993642115,
+        "entropy_nats": 4.141930504227076,
+        "alpha_eff": 0.36363636363636365
+      }
+    },
+    "start_latitude_25S_40S": {
+      "model_a_joint": {
+        "mean": -38.883038352749,
+        "median": -39.12078966932945,
+        "map": -40.0,
+        "ci90_lo": -40.0,
+        "ci90_hi": -36.455169108073264,
+        "ci90_width": 3.544830891926736,
+        "entropy_nats": 1.4162752303797936,
+        "alpha_eff": 0.14285714285714285
+      },
+      "model_a_R_only": {
+        "mean": -32.65860844032407,
+        "median": -32.59317743094347,
+        "map": -29.0,
+        "ci90_lo": -39.74245156007225,
+        "ci90_hi": -25.52960096850805,
+        "ci90_width": 14.212850591564198,
+        "entropy_nats": 2.7683057344939352,
+        "alpha_eff": 0.14285714285714285
+      },
+      "model_b_richardson": {
+        "mean": -32.67523167836132,
+        "median": -32.74442767095887,
+        "map": -31.0,
+        "ci90_lo": -39.724140106372495,
+        "ci90_hi": -25.36598060471058,
+        "ci90_width": 14.358159501661916,
+        "entropy_nats": 2.7714615148824757,
+        "alpha_eff": 0.14285714285714285
+      },
+      "model_c_effort_coastal": {
+        "mean": -36.72146460681893,
+        "median": -37.498170306400695,
+        "map": -38.0,
+        "ci90_lo": -40.0,
+        "ci90_hi": -30.348840357833268,
+        "ci90_width": 9.651159642166732,
+        "entropy_nats": 1.9292152409417551,
+        "n_used": 8
+      },
+      "jackknife_model_a_range": [
+        -39.04,
+        -38.61
+      ],
+      "jackknife_model_c_range": [
+        -37.58,
+        -35.55
+      ]
+    }
+  },
+  "all_catalog": {
+    "subset": "all_catalog",
+    "n_items": 14,
+    "n_pairs_all": 91,
+    "n_pairs_dt60": 47,
+    "n_pairs_dt30": 26,
+    "median_R_all_km": 1747.1973811531443,
+    "rms_R_all_km": 2010.055053010747,
+    "median_R_dt60_km": 1711.6593411633023,
+    "mean_observed_t_d": 762.9285714285714,
+    "close_pairs_300km_120d": [
+      {
+        "pair": "MOT-02 (Daghatane Beach, Mozambique) <-> MOT-03 (Paluma Sandbank, Vilankulo, Mozambique)",
+        "R_km": 294.3,
+        "dt_d": 62.0,
+        "t_mean_d": 690.0,
+        "either_expedition": true
+      },
+      {
+        "pair": "MOT-02 (Daghatane Beach, Mozambique) <-> MOT-06 (South of Chidenguele, Mozambique)",
+        "R_km": 105.8,
+        "dt_d": 119.0,
+        "t_mean_d": 718.5,
+        "either_expedition": false
+      },
+      {
+        "pair": "MOT-06 (South of Chidenguele, Mozambique) <-> MOT-07 (Anvil Bay / Chemucane, Mozambique)",
+        "R_km": 177.4,
+        "dt_d": 6.0,
+        "t_mean_d": 781.0,
+        "either_expedition": false
+      },
+      {
+        "pair": "MOT-10 (Ilot Bernache, Mauritius) <-> MOT-08 (Gris Gris Beach, Mauritius)",
+        "R_km": 57.0,
+        "dt_d": 14.0,
+        "t_mean_d": 801.0,
+        "either_expedition": false
+      },
+      {
+        "pair": "MOT-11 (Riake Beach, Nosy Boraha, Madagascar) <-> MOT-12 (Riake Beach, Nosy Boraha, Madagascar)",
+        "R_km": 0.0,
+        "dt_d": 0.0,
+        "t_mean_d": 821.0,
+        "either_expedition": true
+      },
+      {
+        "pair": "MOT-11 (Riake Beach, Nosy Boraha, Madagascar) <-> MOT-16 (Antsiraka Beach, Pointe a Larree, Madagascar)",
+        "R_km": 24.5,
+        "dt_d": 6.0,
+        "t_mean_d": 824.0,
+        "either_expedition": true
+      },
+      {
+        "pair": "MOT-11 (Riake Beach, Nosy Boraha, Madagascar) <-> MOT-18 (Antsiraka Beach, Pointe a Larree, Madagascar)",
+        "R_km": 24.5,
+        "dt_d": 6.0,
+        "t_mean_d": 824.0,
+        "either_expedition": true
+      },
+      {
+        "pair": "MOT-12 (Riake Beach, Nosy Boraha, Madagascar) <-> MOT-16 (Antsiraka Beach, Pointe a Larree, Madagascar)",
+        "R_km": 24.5,
+        "dt_d": 6.0,
+        "t_mean_d": 824.0,
+        "either_expedition": true
+      },
+      {
+        "pair": "MOT-12 (Riake Beach, Nosy Boraha, Madagascar) <-> MOT-18 (Antsiraka Beach, Pointe a Larree, Madagascar)",
+        "R_km": 24.5,
+        "dt_d": 6.0,
+        "t_mean_d": 824.0,
+        "either_expedition": true
+      },
+      {
+        "pair": "MOT-16 (Antsiraka Beach, Pointe a Larree, Madagascar) <-> MOT-18 (Antsiraka Beach, Pointe a Larree, Madagascar)",
+        "R_km": 0.0,
+        "dt_d": 0.0,
+        "t_mean_d": 827.0,
+        "either_expedition": true
+      }
+    ],
+    "close_pair_coincidence_250km_60d": {
+      "obs_count": 8.0,
+      "null_mean": 5.6792,
+      "null_std": 1.6423235994654257,
+      "p_value": 0.14037192561487702
+    },
+    "close_pair_coincidence_200km_30d": {
+      "obs_count": 8.0,
+      "null_mean": 2.5618,
+      "null_std": 1.3609376143813674,
+      "p_value": 0.0015996800639872025
+    },
+    "travel_time_clock": {
+      "model_a_all_pairs": {
+        "mean": 398.3612829821355,
+        "median": 371.48536922692426,
+        "map": 600.0,
+        "ci90_lo": 180.39084581520177,
+        "ci90_hi": 640.1234012612607,
+        "ci90_width": 459.73255544605894,
+        "entropy_nats": 1.9061556733097875,
+        "alpha_eff": 0.07692307692307693
+      },
+      "model_b_all_pairs": {
+        "mean": 601.709952940869,
+        "median": 584.115397820145,
+        "map": 510.0,
+        "ci90_lo": 325.0319823684032,
+        "ci90_hi": 932.0829147884598,
+        "ci90_width": 607.0509324200566,
+        "entropy_nats": 4.272864869755517,
+        "alpha_eff": 0.07692307692307693
+      },
+      "model_a_dt60_pairs": {
+        "mean": 383.23166758710124,
+        "median": 348.23808981228217,
+        "map": 600.0,
+        "ci90_lo": 164.6709923198741,
+        "ci90_hi": 638.8427556393389,
+        "ci90_width": 474.17176331946473,
+        "entropy_nats": 1.8416819551421604,
+        "alpha_eff": 0.14893617021276595
+      },
+      "model_b_dt60_pairs": {
+        "mean": 566.9852263122215,
+        "median": 543.3191031968628,
+        "map": 460.0,
+        "ci90_lo": 296.2495628441694,
+        "ci90_hi": 914.5221820971581,
+        "ci90_width": 618.2726192529886,
+        "entropy_nats": 4.281480904065826,
+        "alpha_eff": 0.14893617021276595
+      }
+    },
+    "start_latitude_25S_40S": {
+      "model_a_joint": {
+        "mean": -39.58271184067864,
+        "median": -39.662400643987816,
+        "map": -40.0,
+        "ci90_lo": -40.0,
+        "ci90_hi": -37.88104071538391,
+        "ci90_width": 2.118959284616089,
+        "entropy_nats": 0.8505769330606492,
+        "alpha_eff": 0.07692307692307693
+      },
+      "model_a_R_only": {
+        "mean": -31.76228639632287,
+        "median": -31.45287332236293,
+        "map": -25.0,
+        "ci90_lo": -38.99133918578867,
+        "ci90_hi": -25.108769210601398,
+        "ci90_width": 13.88256997518727,
+        "entropy_nats": 2.748402554444998,
+        "alpha_eff": 0.07692307692307693
+      },
+      "model_b_richardson": {
+        "mean": -33.889049285135,
+        "median": -34.05277298951714,
+        "map": -33.0,
+        "ci90_lo": -39.87914203704905,
+        "ci90_hi": -26.151969908835362,
+        "ci90_width": 13.727172128213688,
+        "entropy_nats": 2.7013939047910833,
+        "alpha_eff": 0.07692307692307693
+      },
+      "model_c_effort_coastal": {
+        "mean": -38.53037326612623,
+        "median": -38.522429139288256,
+        "map": -38.0,
+        "ci90_lo": -40.0,
+        "ci90_hi": -36.36890873835616,
+        "ci90_width": 3.6310912616438387,
+        "entropy_nats": 1.413909023857127,
+        "n_used": 14
+      },
+      "jackknife_model_a_range": [
+        -39.64,
+        -39.49
+      ],
+      "jackknife_model_c_range": [
+        -39.0,
+        -38.34
+      ]
+    }
+  }
+}
